@@ -1,0 +1,6 @@
+{
+  "name": "Crypto Arbitrage Terminal",
+  "description": "Real-time crypto arbitrage monitoring website focused on MEXC new listings and Solana DEXes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
